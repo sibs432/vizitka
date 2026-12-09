@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: aliceblue;
+    font-family: Arial, sans-serif;   
+}
+header{
+    text-align:center;
+    padding:40px;
+}
+main{
+    display:flex ;
+    gap: 40px;
+    justify-content: center;
+}
+.card{
+    background:orange ;
+    padding:40px ;
+    border-radius:10px ;
+    transition: 0.3s;
+}
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+@media (max-width: 600px){
+    main{
+        flex-direction: column;
+        gap: 15px
+    }
+    header{
+        padding: 17px;
+    }
+    .card{
+        padding: 17px;
+    }
+    .card h2{
+        font-size: 18px;
+    }
+
+}
